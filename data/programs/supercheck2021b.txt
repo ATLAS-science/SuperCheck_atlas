@@ -1,0 +1,14 @@
+# SuperCheck 2021 (2nd SuperCheck), held with SC 2021
+# source: https://sc21.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited Let's Make MPI and Checkpoint-Restart Libraries Work Better Together | Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}
+@invited How realtime supercomputing is powering new models of experimental science | Deborah Bard {Deborah Bard Dblpcacxbihh}
+@panel Can checkpoint/restart tools ever keep pace with fast-changing HPC architectures, technologies, and workloads? | Rebecca Hartman-Baker {Rebecca Hartman-Baker Dblpbgxhfai}; Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}; Sarp Oral {Sarp Oral Dblpgbxfbhi}; Eric Roman {Eric Roman Dblpdcxdai}; John Shalf {John Shalf Dblpeaxcbjh}
+@talk Survey on Checkpoint/Restart | Donglai Dai {Donglai Dai Dblpahxbhjc}
+@talk C/R Collaboration Updates | Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}; Rebecca Hartman-Baker {Rebecca Hartman-Baker Dblpbgxhfai}; Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}; Devesh Tiwari {Devesh Tiwari Dblphgxjaid}
+Towards Aggregated Asynchronous Checkpointing | Mikaila Gossman
+Checkpoint-Restart Libraries Must Become More Fault Tolerant | Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}; Derek Schafer {Derek Schafer Dblpcejxfgid}
+MANA-2.0: A Future-Proof Design for Transparent Checkpointing of MPI at Scale | Yao Xu {Yao Xu Dblpehxfibc}; Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}; Rohan Garg {Rohan Garg Dblpcdxeicgyb}; Harsh Khetawat {Harsh Khetawat Dblpcecxcheb}; Rebecca Hartman-Baker {Rebecca Hartman-Baker Dblpbgxhfai}; Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}
+Evaluating Multi-Level Checkpointing for Distributed Deep Neural Network Training | Quentin Anthony {Quentin Anthony Dblpcfcxhace}; Donglai Dai {Donglai Dai Dblpahxbhjc}
+Erasure-Coding-Based Fault Tolerance for Recommendation Model Training | Kaige Liu {Kaige Liu Dblpbijxigia}; Jack Kosaian {Jack Kosaian Dblpbiixjjbb}; K. V. Rashmi {K. V. Rashmi Dblpeaxhbbd}

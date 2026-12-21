@@ -1,0 +1,25 @@
+edition,year,kind,title,people,session,programme
+2,2021,invited,Let's Make MPI and Checkpoint-Restart Libraries Work Better Together,Anthony Skjellum,,supercheck2021b.txt
+2,2021,invited,How realtime supercomputing is powering new models of experimental science,Deborah Bard,,supercheck2021b.txt
+2,2021,panel,"Can checkpoint/restart tools ever keep pace with fast-changing HPC architectures, technologies, and workloads?",Rebecca Hartman-Baker; Gene Cooperman; Bogdan Nicolae; Sarp Oral; Eric Roman; John Shalf,,supercheck2021b.txt
+2,2021,talk,Survey on Checkpoint/Restart,Donglai Dai,,supercheck2021b.txt
+2,2021,talk,C/R Collaboration Updates,Zhengji Zhao; Rebecca Hartman-Baker; Gene Cooperman; Devesh Tiwari,,supercheck2021b.txt
+2,2021,paper,Towards Aggregated Asynchronous Checkpointing,Mikaila Gossman,,supercheck2021b.txt
+2,2021,paper,Checkpoint-Restart Libraries Must Become More Fault Tolerant,Anthony Skjellum; Derek Schafer,,supercheck2021b.txt
+2,2021,paper,MANA-2.0: A Future-Proof Design for Transparent Checkpointing of MPI at Scale,Yao Xu; Zhengji Zhao; Rohan Garg; Harsh Khetawat; Rebecca Hartman-Baker; Gene Cooperman,,supercheck2021b.txt
+2,2021,paper,Evaluating Multi-Level Checkpointing for Distributed Deep Neural Network Training,Quentin Anthony; Donglai Dai,,supercheck2021b.txt
+2,2021,paper,Erasure-Coding-Based Fault Tolerance for Recommendation Model Training,Kaige Liu; Jack Kosaian; K. V. Rashmi,,supercheck2021b.txt
+3,2022,invited,DAOS - Nextgen Storage Stack for HPC and AI,Johann Lombardi,,supercheck2022.txt
+3,2022,paper,Spot-On: A Checkpointing Framework for Fault-Tolerant Long-Running Workloads on Cloud Spot Instances,Ashley Tung; Haiyan Wang; Yue Li; Zhong Wang; Jingchao Sun,,supercheck2022.txt
+3,2022,paper,Analyzing the Energy Consumption of Synchronous and Asynchronous Checkpointing Strategies,Grant Wilkins; Mikaila Gossman; Bogdan Nicolae; Melissa Smith; Jon Calhoun,,supercheck2022.txt
+3,2022,paper,pyDMTCP: Python Interface to DMTCP via SLURM,Gabi Dadush; Yehonatan Fridman; Re'em Harel; Gal Oren,,supercheck2022.txt
+3,2022,paper,Extending MPI API Support in MANA,Tarun Malviya; Zhengji Zhao; Rebecca Hartman-Baker; Gene Cooperman,,supercheck2022.txt
+3,2022,paper,ReMPI: A Record-and-Replay Tool for Debugging Non-Deterministic MPI Applications,Kento Sato,,supercheck2022.txt
+3,2022,paper,Debugging MPI Implementations via Reduction-to-Primitives,Gene Cooperman; Dahong Li; Zhengji Zhao,,supercheck2022.txt
+3,2022,paper,Designing an Adaptive Application-Level Checkpoint Management System for Malleable MPI Applications,Jophin John; Michael Gerndt,,supercheck2022.txt
+3,2022,paper,Emergency Backup for Scientific Applications,Aniello Esposito; Christopher Haine; Ali Mohammed,,supercheck2022.txt
+3,2022,paper,HPC Checkpoint-Restart Strategy Using NVRAM,Yehonatan Fridman; Yaniv Snir; Matan Rusanovsky; Kfir Zvi; Harel Levin; Danny Hendler; Hagit Attiya; Gal Oren,,supercheck2022.txt
+3,2022,paper,"CXL, PMEM, and Checkpointing - The Path Forward",Kurt Keville; Po Hao Chen,,supercheck2022.txt
+4,2023,paper,Asynchronous Multi-Level Checkpointing: An Enabler of Reproducibility using Checkpoint History Analytics,Kevin Assogba; Bogdan Nicolae; Hubertus Van Dam; M. Mustafa Rafique,,supercheck2023.txt
+4,2023,paper,Checkpoint/Restart for CUDA Kernels,Niklas Eiling; Stefan Lankes; Antonello Monti,,supercheck2023.txt
+4,2023,paper,Implementation-Oblivious Transparent Checkpoint-Restart for MPI,Yao Xu; Leonid Belyaev; Twinkle Jain; Derek Schafer; Anthony Skjellum; Gene Cooperman,,supercheck2023.txt
