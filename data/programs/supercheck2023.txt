@@ -1,0 +1,7 @@
+# SuperCheck 2023 (4th SuperCheck), held with SC 2023
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Asynchronous Multi-Level Checkpointing: An Enabler of Reproducibility using Checkpoint History Analytics | Kevin Assogba {Kevin Assogba Dblpcbixhaeb}; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}; Hubertus Van Dam {Hubertus Van Dam Dblpijxbdcd}; M. Mustafa Rafique {M. Mustafa Rafique Dblpdcxfeae}
+Checkpoint/Restart for CUDA Kernels | Niklas Eiling {Niklas Eiling Dblpbihxahjc}; Stefan Lankes {Stefan Lankes Dblpfhxebgd}; Antonello Monti {Antonello Monti Dblpdhxbcdf}
+Implementation-Oblivious Transparent Checkpoint-Restart for MPI | Yao Xu {Yao Xu Dblpehxfibc}; Leonid Belyaev {Leonid Belyaev Dblpchbxjfhd}; Twinkle Jain {Twinkle Jain Dblpcgexjgid}; Derek Schafer {Derek Schafer Dblpcejxfgid}; Anthony Skjellum {Anthony Skjellum Dblpeaxgffi}; Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}

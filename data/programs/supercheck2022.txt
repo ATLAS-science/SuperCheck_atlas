@@ -1,0 +1,15 @@
+# SuperCheck 2022 (3rd SuperCheck), held with SC 2022
+# source: https://sc22.supercomputing.org (programme pages) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited DAOS - Nextgen Storage Stack for HPC and AI | Johann Lombardi {Johann Lombardi Dblpcbbxghfc}
+Spot-On: A Checkpointing Framework for Fault-Tolerant Long-Running Workloads on Cloud Spot Instances | Ashley Tung {Ashley Tung Dblpddaxeaij}; Haiyan Wang; Yue Li {Yue Li Dblpgbxfaa}; Zhong Wang {Zhong Wang Dblpacxcacfyd}; Jingchao Sun {Jingchao Sun Dblpgcxbagai}
+Analyzing the Energy Consumption of Synchronous and Asynchronous Checkpointing Strategies | Grant Wilkins {Grant Wilkins Dblpdcgxaeig}; Mikaila Gossman; Bogdan Nicolae {Bogdan Nicolae Dblpifxeffd}; Melissa Smith {Melissa Smith Dblpggxcadb}; Jon Calhoun {Jon Calhoun Dblpcfcxhbfg}
+pyDMTCP: Python Interface to DMTCP via SLURM | Gabi Dadush; Yehonatan Fridman {Yehonatan Fridman Dblpcgcxdjfi}; Re'em Harel {Re'em Harel Dblpcfaxjbcb}; Gal Oren {Gal Oren Dblpbidxahdf}
+Extending MPI API Support in MANA | Tarun Malviya {Tarun Malviya Dblpddfxhfeh}; Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}; Rebecca Hartman-Baker {Rebecca Hartman-Baker Dblpbgxhfai}; Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}
+ReMPI: A Record-and-Replay Tool for Debugging Non-Deterministic MPI Applications | Kento Sato {Kento Sato Dblphbxdagj}
+Debugging MPI Implementations via Reduction-to-Primitives | Gene Cooperman {Gene Cooperman Dblpcxgenecooperman}; Dahong Li; Zhengji Zhao {Zhengji Zhao Dblpeaxefgh}
+Designing an Adaptive Application-Level Checkpoint Management System for Malleable MPI Applications | Jophin John {Jophin John Dblpcgdxffjd}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+Emergency Backup for Scientific Applications | Aniello Esposito {Aniello Esposito Dblpfixbagdb}; Christopher Haine {Christopher Haine Dblpbeexceie}; Ali Mohammed {Ali Mohammed Dblpcbaxdecd}
+HPC Checkpoint-Restart Strategy Using NVRAM | Yehonatan Fridman {Yehonatan Fridman Dblpcgcxdjfi}; Yaniv Snir {Yaniv Snir Dblpdabxibge}; Matan Rusanovsky {Matan Rusanovsky Dblpceexehja}; Kfir Zvi {Kfir Zvi Dblpccexjcdc}; Harel Levin {Harel Levin Dblpcabxebeb}; Danny Hendler {Danny Hendler Dblphbxbeid}; Hagit Attiya {Hagit Attiya Dblpaxhagitattiya}; Gal Oren {Gal Oren Dblpbidxahdf}
+CXL, PMEM, and Checkpointing - The Path Forward | Kurt Keville {Kurt Keville Dblpfhxjjcj}; Po Hao Chen {Po Hao Chen Dblphhxhgeiyc}

@@ -1,0 +1,6 @@
+# One row per edition of SuperCheck. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2021	1		February 2021	online (hosted by NERSC, Berkeley, California, USA)	
+2	2021	2	sc	November 2021	St. Louis, Missouri, USA	https://sc21.supercomputing.org/proceedings/workshops/workshop_sessions.html
+3	2022	3	sc	November 2022	Dallas, Texas, USA	https://sc22.supercomputing.org/proceedings/workshops/workshop_sessions.html
+4	2023	4	sc	November 2023	Denver, Colorado, USA	https://dblp.org/db/conf/sc/index.html
