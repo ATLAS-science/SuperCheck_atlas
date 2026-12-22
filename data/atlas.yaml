@@ -3,8 +3,8 @@ id: supercheck
 short: "SuperCheck"
 name: "International Symposium on Checkpointing for Supercomputing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SuperCheck_atlas
-site: https://zebozebo702.github.io/SuperCheck_atlas/
+repo: https://github.com/ATLAS-science/SuperCheck_atlas
+site: https://atlas-science.github.io/SuperCheck_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at SuperCheck, the International Symposium on Checkpointing for Supercomputing:
   a meeting on checkpointing: saving the state of a long computation so that it can restart after a failure. It began in February 2021 as an online meeting of its own (hosted by NERSC) and met with SC from 2021 to 2023.

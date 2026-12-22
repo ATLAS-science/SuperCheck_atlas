@@ -1,6 +1,6 @@
 # SuperCheck Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SuperCheck_atlas/**
+**Open the atlas: https://atlas-science.github.io/SuperCheck_atlas/**
 
 A map of the people of **SuperCheck, the International Symposium on Checkpointing for Supercomputing**: a meeting on checkpointing: saving the state of a long computation so that it can restart after a failure.
 
